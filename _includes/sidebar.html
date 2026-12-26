@@ -2,6 +2,7 @@
 <nav class="top-nav" aria-label="Main navigation">
   <ul>
     <li><a href="{{ '/index.html' | relative_url }}"{% if page.url == '/' or page.url == '/index.html' %} class="current" aria-current="page"{% endif %}>Home</a></li>
+    <li><a href="{{ '/news/' | relative_url }}"{% if page.url contains '/news/' %} class="current"{% if page.url == '/news/' %} aria-current="page"{% endif %}{% endif %}>News</a></li>
     <li><a href="{{ '/publications.html' | relative_url }}"{% if page.url == '/publications.html' %} class="current" aria-current="page"{% endif %}>Publications</a></li>
     <li><a href="{{ '/students-teaching.html' | relative_url }}"{% if page.url == '/students-teaching.html' %} class="current" aria-current="page"{% endif %}>Students &amp; Teaching</a></li>
     <li><a href="{{ '/projects-awards.html' | relative_url }}"{% if page.url == '/projects-awards.html' %} class="current" aria-current="page"{% endif %}>Projects &amp; Awards</a></li>

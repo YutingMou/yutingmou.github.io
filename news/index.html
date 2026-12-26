@@ -1,0 +1,28 @@
+---
+layout: news
+title: News
+---
+<h1 class="page-title" lang="en">News</h1>
+{% assign events = site.posts | where: "layout", "news-item" | sort: "date" | reverse %}
+{% assign years = events | group_by_exp: "event", "event.date | date: '%Y'" %}
+{% for year in years %}
+  <section class="news-year">
+    <h2 class="section-head">{{ year.name }}</h2>
+    <ol class="news-list">
+      {% for event in year.items %}
+        <li>
+          <a class="news-entry" href="{{ event.url | relative_url }}">
+            <div>
+              {% include news-meta.html event=event %}
+              <h3>{{ event.title | escape }}</h3>
+              <p>{{ event.summary | escape }}</p>
+            </div>
+            {% if event.cover %}
+              <img src="{{ event.cover | relative_url }}" alt="" loading="lazy">
+            {% endif %}
+          </a>
+        </li>
+      {% endfor %}
+    </ol>
+  </section>
+{% endfor %}

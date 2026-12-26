@@ -1,0 +1,17 @@
+---
+layout: news
+---
+<a class="news-back" href="{{ '/news/' | relative_url }}">← 返回 News</a>
+<article class="news-article">
+  <header>
+    {% include news-meta.html event=page %}
+    <h1 class="page-title">{{ page.title | escape }}</h1>
+  </header>
+  {% if page.cover %}
+    <figure>
+      <img src="{{ page.cover | relative_url }}" alt="{{ page.alt | escape }}">
+      {% if page.caption %}<figcaption>{{ page.caption | escape }}</figcaption>{% endif %}
+    </figure>
+  {% endif %}
+  {{ content }}
+</article>

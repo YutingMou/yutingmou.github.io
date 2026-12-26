@@ -1,0 +1,7 @@
+{% assign event = include.event %}
+{% assign date_format = event.date_format | default: '%Y年%-m月%-d日' %}
+{% assign iso_format = event.iso_format | default: '%Y-%m-%d' %}
+<div class="news-meta">
+  <time datetime="{{ event.date | date: iso_format }}">{{ event.date | date: date_format }}</time>
+  <span class="news-topic">{{ event.topic | escape }}</span>
+</div>
