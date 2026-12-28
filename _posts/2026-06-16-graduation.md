@@ -2,7 +2,7 @@
 layout: news-item
 permalink: /news/2026-graduation/
 title: 牟玉亭作为教师代表在学院2026届毕业典礼上发言
-topic: 毕业典礼
+topic: 毕业
 summary: 牟老师回顾了与同学们一起度过的四年，并寄语毕业生保持深度思考的能力，认真做事，坚持长期主义。
 cover: /images/2026年毕业典礼.jpg
 alt: 牟老师在毕业典礼讲台上发言
